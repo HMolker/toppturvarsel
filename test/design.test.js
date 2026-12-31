@@ -9,7 +9,7 @@ import { loginPage } from '../src/authpages.js';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const pub = path.join(root, 'public');
 
-test('every page loads the shared Molker Digital stylesheet and uses no hard-coded colours', () => {
+test('every page loads the shared Digits by Molker stylesheet and uses no hard-coded colours', () => {
   const out = execFileSync('node', [path.join(root, 'scripts/check-design.mjs'), pub], { encoding: 'utf8' });
   assert.match(out, /^ok:/);
 });

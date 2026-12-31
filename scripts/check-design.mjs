@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Smoke test for an app that uses the Molker Digital design.
+// Smoke test for an app that uses the Digits by Molker design.
 // Usage: node check-app.mjs <public-folder> [--allow-hex-in=js]
 // Fails if an .html page does not load /shared/molker.css, or if html/css
 // (outside molker.css itself) contains a hard-coded hex colour.

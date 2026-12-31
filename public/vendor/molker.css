@@ -1,6 +1,6 @@
 /* =====================================================================
- * molker.css - Molker Digital shared stylesheet (one file per tool).
- * Source of truth: the Molker Digital design system (tokens.json +
+ * molker.css - Digits by Molker shared stylesheet (one file per tool).
+ * Source of truth: the Digits by Molker design system (tokens.json +
  * components/bundle.css). Copy this file unchanged into a tool's public
  * folder; add tool-specific rules in a SEPARATE file loaded after it.
  * Fonts: optional woff2 in ./fonts (IBMPlexSans-Regular/Medium/SemiBold/
@@ -43,7 +43,7 @@
   color-scheme: dark;
 }
 
-/* Molker Digital - shared components. Reads only tokens (see tokens.json). */
+/* Digits by Molker - shared components. Reads only tokens (see tokens.json). */
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body { background: var(--page); color: var(--ink); font-family: var(--font-sans); font-size: 15px; line-height: 1.55; -webkit-text-size-adjust: 100%; }

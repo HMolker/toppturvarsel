@@ -1,8 +1,8 @@
 # Fjällskred
 
-<img src="public/brand/logo.png" alt="Fjällskred — Molker Digital free-touring monitor" width="220">
+<img src="public/brand/logo.png" alt="Fjällskred — Digits by Molker free-touring monitor" width="220">
 
-*Molker Digital · free-touring monitor.* (The code, Docker service and
+*Digits by Molker · free-touring monitor.* (The code, Docker service and
 environment still use the working name `toppturvarsel`.)
 
 A self-hosted web service for ski touring in Norway, Sweden and (from v6)
@@ -36,7 +36,7 @@ process, zero npm dependencies, one Docker container.
 
 ## Look
 
-Since v6.4 the look is the shared **Molker Digital design** (the `molker-design` repo,
+Since v6.4 the look is the shared **Digits by Molker design** (the `molker-design` repo,
 served by the Pi at `/shared/molker.css`), used the same way by all my tools:
 page frame, header, nav bar, cards, buttons, tables, footer and both themes come
 from it. Each page loads `vendor/molker.css` (a copy shipped with the app, so

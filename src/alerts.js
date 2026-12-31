@@ -212,7 +212,7 @@ export function buildEmail(alerts) {
     'A big load is when the bulletin matters most. Read it before you commit,',
     'and remember a regional forecast describes a region, not your slope.',
     '',
-    '— Fjällskred · Molker Digital free-touring monitor',
+    '— Fjällskred · Digits by Molker free-touring monitor',
   ].join('\n');
 
   return { subject, text };

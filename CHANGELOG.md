@@ -3,6 +3,12 @@
 Every version is a git tag. To go back to one: `git checkout <tag>` and
 `docker compose up -d --build` (see INSTALL.md, step 10).
 
+## v6.5.0 — New name: Digits by Molker (2026-12-31)
+
+- The brand name "Molker Digital" is now **Digits by Molker** in the header, the
+  logo, the page texts, the alert e-mails and the shared stylesheet. Older
+  entries below keep the old name.
+
 ## v6.4.1 — Tour editor in the top menu (2026-10-11)
 
 - **The tour editor is in the top menu** with Conditions, Plan a tour and

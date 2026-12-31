@@ -102,7 +102,7 @@ const OVERLAY_CSS = `
 
 const TITLE_HTML = `
   <img class="logo" src="/brand/logo.png" alt="">
-  <div class="eb">Fjällskred · Molker Digital · Walkthrough</div>
+  <div class="eb">Fjällskred · Digits by Molker · Walkthrough</div>
   <h1>The complete tool, through one simulated storm week</h1>
   <div class="rule"></div>
   <p>Monday 8 – Sunday 14 February 2027. Snow, avalanche bulletins, routes, terrain, forecasts and
